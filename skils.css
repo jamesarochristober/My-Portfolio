@@ -1,0 +1,1952 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.Skils {
+    width: 100vw;
+    height: 100vh;
+}
+
+.Skils > .header {
+    height: 10%;
+   
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 0 50px;
+
+    flex-wrap: wrap;
+
+    background-color: lightgreen;
+
+   
+
+}
+
+.Skils > .header > .logo {
+     font-size: 50px;
+     font-weight: 700;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+     padding-left: 100px;
+     color: olive;
+     
+}
+
+.Skils > .header > ul {
+    display: flex;
+    font-size: 30px;
+    gap: 40px;
+
+    flex-wrap: wrap;
+  
+}
+
+.Skils > .header > ul li {
+    list-style: none;
+}
+
+.Skils > .header > ul li a {
+    text-decoration: none;
+}
+
+
+.Skils > .header1 {
+    width: 100%;
+    height: 90%;
+
+    background-color: pink;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+.Skils > .body {
+    width: 100vw;
+    height: 90%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+    background-color: whitesmoke;
+
+    padding: 50px 50px;
+
+}
+
+
+
+.card1{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card1 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card1 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card1 > .role{
+    color: blue;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+
+
+.card1:hover.card1::after{
+    content: "👌👌👌👌";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, white, teal, pink, blue, green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+.card2{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card2 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card2 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(0, 255, 81);
+    font-size: 30px;
+}
+
+.body >.card2 > .role{
+    color: purple;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card2:hover.card2::after{
+    content: "🤢😃🐱‍🚀😃😁";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, white, teal, pink);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+
+
+.card3{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card3 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card3 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card3 > .role{
+    color: yellow;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card3:hover.card3::after{
+    content: "🎂🎉🎂🤳🐱‍🏍";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, pink, blue, green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+
+
+
+
+.card4{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card4 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card4 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card4 > .role{
+    color: blue;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+
+
+.card4:hover.card4::after{
+    content: "💖🍷😒🤷‍♀️🎶";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, rgb(255, 255, 255), rgb(128, 0, 53), pink, rgb(175, 175, 195), green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+.card5{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./5.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card5 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card5 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card5 > .role{
+    color: purple;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card5:hover.card5::after{
+    content: "🤷‍♀️🐱‍🏍🥤🍗🤞";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, yellow, teal, pink);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+
+
+.card6{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./6.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card6 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card6 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card6 > .role{
+    color: yellow;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card6:hover.card6::after{
+    content: "🤦‍♀️🙌🤢👍✌";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, greenyellow, rgb(244, 242, 243), gray);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+
+ @media(max-width:1024px){
+
+    
+.Skils {
+    width: 100vw;
+    height: 100vh;
+}
+
+.Skils > .header {
+    height: 12%;
+   
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 0 40px;
+
+    flex-wrap: wrap;
+
+    background-color: lightgreen;
+
+   
+
+}
+
+.Skils > .header > .logo {
+     font-size: 45px;
+     font-weight: 600;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+     padding-left: 100px;
+     color: olive;
+     
+}
+
+.Skils > .header > ul {
+    display: flex;
+    font-size: 25px;
+    gap: 40px;
+
+    flex-wrap: wrap;
+  
+}
+
+.Skils > .header > ul li {
+    list-style: none;
+}
+
+.Skils > .header > ul li a {
+    text-decoration: none;
+}
+
+
+.Skils > .header1 {
+    width: 100%;
+    height: 90%;
+
+    background-color: pink;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+.Skils > .body {
+    width: 100vw;
+    height: 1650px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+    background-color: whitesmoke;
+
+    padding: 50px 50px;
+
+}
+
+
+
+.card1{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card1 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card1 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card1 > .role{
+    color: blue;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+
+
+.card1:hover.card1::after{
+    content: "👌👌👌👌";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, white, teal, pink, blue, green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+.card2{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card2 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card2 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(0, 255, 81);
+    font-size: 30px;
+}
+
+.body >.card2 > .role{
+    color: purple;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card2:hover.card2::after{
+    content: "🤢😃🐱‍🚀😃😁";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, white, teal, pink);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+
+
+.card3{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card3 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card3 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card3 > .role{
+    color: yellow;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card3:hover.card3::after{
+    content: "🎂🎉🎂🤳🐱‍🏍";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, pink, blue, green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+
+
+
+
+.card4{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card4 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card4 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card4 > .role{
+    color: blue;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+
+
+.card4:hover.card4::after{
+    content: "💖🍷😒🤷‍♀️🎶";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, rgb(255, 255, 255), rgb(128, 0, 53), pink, rgb(175, 175, 195), green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+.card5{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./5.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card5 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card5 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card5 > .role{
+    color: purple;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card5:hover.card5::after{
+    content: "🤷‍♀️🐱‍🏍🥤🍗🤞";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, yellow, teal, pink);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+
+
+.card6{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./6.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card6 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card6 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card6 > .role{
+    color: yellow;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card6:hover.card6::after{
+    content: "🤦‍♀️🙌🤢👍✌";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, greenyellow, rgb(244, 242, 243), gray);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+ }
+
+
+
+ 
+ @media(max-width:769px){
+
+    
+.Skils {
+    width: 100vw;
+    height: 100vh;
+}
+
+.Skils > .header {
+    height: 15%;
+   
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 0 50px;
+
+    flex-wrap: wrap;
+
+    background-color: lightgreen;
+
+   
+
+}
+
+.Skils > .header > .logo {
+     font-size: 40px;
+     font-weight: 500;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+     padding-left: 70px;
+     color: olive;
+     
+}
+
+.Skils > .header > ul {
+    display: flex;
+    font-size: 20px;
+    gap: 35px;
+
+    flex-wrap: wrap;
+  
+}
+
+.Skils > .header > ul li {
+    list-style: none;
+}
+
+.Skils > .header > ul li a {
+    text-decoration: none;
+}
+
+
+.Skils > .header1 {
+    width: 100%;
+    height: 90%;
+
+    background-color: pink;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+.Skils > .body {
+    width: 100vw;
+    height: 3230px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+    background-color: whitesmoke;
+
+    padding: 50px 50px;
+
+}
+
+
+
+.card1{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card1 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card1 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card1 > .role{
+    color: blue;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+
+
+.card1:hover.card1::after{
+    content: "👌👌👌👌";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, white, teal, pink, blue, green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+.card2{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card2 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card2 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(0, 255, 81);
+    font-size: 30px;
+}
+
+.body >.card2 > .role{
+    color: purple;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card2:hover.card2::after{
+    content: "🤢😃🐱‍🚀😃😁";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, white, teal, pink);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+
+
+.card3{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card3 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card3 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card3 > .role{
+    color: yellow;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card3:hover.card3::after{
+    content: "🎂🎉🎂🤳🐱‍🏍";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, pink, blue, green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+
+
+
+
+.card4{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card4 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card4 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card4 > .role{
+    color: blue;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+
+
+.card4:hover.card4::after{
+    content: "💖🍷😒🤷‍♀️🎶";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, rgb(255, 255, 255), rgb(128, 0, 53), pink, rgb(175, 175, 195), green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+.card5{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./5.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card5 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card5 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card5 > .role{
+    color: purple;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card5:hover.card5::after{
+    content: "🤷‍♀️🐱‍🏍🥤🍗🤞";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, yellow, teal, pink);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+
+
+.card6{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./6.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card6 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card6 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card6 > .role{
+    color: yellow;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card6:hover.card6::after{
+    content: "🤦‍♀️🙌🤢👍✌";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, greenyellow, rgb(244, 242, 243), gray);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+ }
+
+
+ 
+ @media(max-width:426px){
+
+    
+.Skils {
+    width: 100vw;
+    height: 100vh;
+}
+
+.Skils > .header {
+    height: 15%;
+   
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 0 50px;
+
+    flex-wrap: wrap;
+
+    background-color: lightgreen;
+
+   
+
+}
+
+.Skils > .header > .logo {
+     font-size: 30px;
+     font-weight: 500;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+     padding-left: 25px;
+     color: olive;
+
+}
+
+.Skils > .header > ul {
+    display: flex;
+    font-size: 20px;
+    gap: 35px;
+
+    flex-wrap: wrap;
+  
+}
+
+.Skils > .header > ul li {
+    list-style: none;
+}
+
+.Skils > .header > ul li a {
+    text-decoration: none;
+}
+
+
+.Skils > .header1 {
+    width: 100%;
+    height: 90%;
+
+    background-color: pink;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+.Skils > .body {
+    width: 100vw;
+    height: 3230px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+    background-color: whitesmoke;
+
+    padding: 50px 50px;
+
+}
+
+
+
+.card1{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card1 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card1 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card1 > .role{
+    color: blue;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+
+
+.card1:hover.card1::after{
+    content: "👌👌👌👌";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, white, teal, pink, blue, green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+.card2{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card2 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card2 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(0, 255, 81);
+    font-size: 30px;
+}
+
+.body >.card2 > .role{
+    color: purple;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card2:hover.card2::after{
+    content: "🤢😃🐱‍🚀😃😁";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, white, teal, pink);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+
+
+.card3{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card3 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card3 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card3 > .role{
+    color: yellow;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card3:hover.card3::after{
+    content: "🎂🎉🎂🤳🐱‍🏍";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, pink, blue, green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+
+
+
+
+.card4{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card4 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card4 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card4 > .role{
+    color: blue;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+
+
+.card4:hover.card4::after{
+    content: "💖🍷😒🤷‍♀️🎶";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, rgb(255, 255, 255), rgb(128, 0, 53), pink, rgb(175, 175, 195), green);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+.card5{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./5.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card5 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card5 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card5 > .role{
+    color: purple;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card5:hover.card5::after{
+    content: "🤷‍♀️🐱‍🏍🥤🍗🤞";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, yellow, teal, pink);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+
+
+.card6{
+    width: 400px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: url(./6.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    gap: 10px;
+
+    position: relative;
+    
+}
+
+.body > .card6 > img{
+    width: 300px;
+    margin-top: -115px;
+}
+
+.body >.card6 > .name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red;
+    font-size: 30px;
+}
+
+.body >.card6 > .role{
+    color: yellow;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
+.card6:hover.card6::after{
+    content: "🤦‍♀️🙌🤢👍✌";
+    width: 100%;
+    height: 100%;
+
+    font-size: 40px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+   background: linear-gradient(to bottom, greenyellow, rgb(244, 242, 243), gray);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+ }
+
+
+

@@ -1,0 +1,491 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: lightslategray;
+    font-size: 15px;
+}
+
+.container{
+    width: 80%;
+    margin: 50px auto;
+}
+
+.container > .contact-box {
+    background: white;
+    display: flex;
+}
+
+.container > .contact-box > .contact-left {
+    flex-basis: 60%;
+    padding: 40px 60px;
+    font-size: 20px;
+}
+
+.container > .contact-box > .contact-right {
+    flex-basis: 40%;
+    padding: 40px;
+    background: blueviolet;
+    color: white;
+     font-size: 20px;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: 700;
+}
+
+.container p {
+    margin-bottom: 40px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(166, 203, 20);
+}
+ 
+.input-row{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+
+}
+
+.input-row > ..input-group {
+    flex-basis: 45%;
+}
+
+.input{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid rgb(110, 5, 40);
+    outline: none;
+    padding-bottom: 5px;
+}
+
+textarea {
+    width: 100%;
+    border: 1px solid blue;
+    outline: none;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+label {
+    margin-top: 6px;
+    display: block;
+    color: black;
+}
+
+button {
+    width: 100px;
+    height: 30px;
+    background-color: rgb(0, 255, 64);
+    color: rgb(250, 91, 5);
+    border-radius: 999px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     box-shadow: 0 5px 10px 5px gray;
+}
+
+.contact-left h3 {
+    color: black;
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+.contact-right h3 {
+    color: rgb(199, 12, 68);
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+tr td:first-child {
+    padding-right: 20px;
+}
+
+tr td {
+    padding-top: 20px;
+}
+
+
+
+@media(max-width:1024px){
+    
+body{
+    background-color: lightslategray;
+    font-size: 15px;
+}
+
+.container{
+    width: 80%;
+    margin: 50px auto;
+}
+
+.container > .contact-box {
+    background: white;
+    display: flex;
+}
+
+.container > .contact-box > .contact-left {
+    flex-basis: 60%;
+    padding: 40px 60px;
+    font-size: 20px;
+}
+
+.container > .contact-box > .contact-right {
+    flex-basis: 40%;
+    padding: 40px;
+    background: blueviolet;
+    color: white;
+     font-size: 20px;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: 700;
+}
+
+.container p {
+    margin-bottom: 40px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(166, 203, 20);
+}
+ 
+.input-row{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+
+}
+
+.input-row > ..input-group {
+    flex-basis: 45%;
+}
+
+.input{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid rgb(110, 5, 40);
+    outline: none;
+    padding-bottom: 5px;
+}
+
+textarea {
+    width: 100%;
+    border: 1px solid blue;
+    outline: none;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+label {
+    margin-top: 6px;
+    display: block;
+    color: black;
+}
+
+button {
+    width: 100px;
+    height: 30px;
+    background-color: rgb(0, 255, 64);
+    color: rgb(250, 91, 5);
+    border-radius: 999px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     box-shadow: 0 5px 10px 5px gray;
+}
+
+.contact-left h3 {
+    color: black;
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+.contact-right h3 {
+    color: rgb(199, 12, 68);
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+tr td:first-child {
+    padding-right: 20px;
+}
+
+tr td {
+    padding-top: 20px;
+}
+
+}
+
+
+@media(max-width:769px){
+
+        
+body{
+    background-color: lightslategray;
+    font-size: 15px;
+}
+
+.container{
+    width: 80%;
+    margin: 50px auto;
+}
+
+.container > .contact-box {
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+}
+
+.container > .contact-box > .contact-left {
+    flex-basis: 90%;
+    padding: 40px 60px;
+    font-size: 20px;
+}
+
+.container > .contact-box > .contact-right {
+    flex-basis: 40%;
+    padding: 40px;
+    background: blueviolet;
+    color: white;
+     font-size: 20px;
+
+     margin-bottom: 20px;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: 700;
+}
+
+.container p {
+    margin-bottom: 40px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(166, 203, 20);
+}
+ 
+.input-row{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+
+}
+
+.input-row > ..input-group {
+    flex-basis: 45%;
+}
+
+.input{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid rgb(110, 5, 40);
+    outline: none;
+    padding-bottom: 5px;
+}
+
+textarea {
+    width: 100%;
+    border: 1px solid blue;
+    outline: none;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+label {
+    margin-top: 6px;
+    display: block;
+    color: black;
+}
+
+button {
+    width: 100px;
+    height: 30px;
+    background-color: rgb(0, 255, 64);
+    color: rgb(250, 91, 5);
+    border-radius: 999px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     box-shadow: 0 5px 10px 5px gray;
+
+     display: flex;
+     justify-content: center;
+     align-items: center;
+
+    
+}
+
+.contact-left h3 {
+    color: black;
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+.contact-right h3 {
+    color: rgb(199, 12, 68);
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+tr td:first-child {
+    padding-right: 20px;
+}
+
+tr td {
+    padding-top: 20px;
+}
+
+}
+
+
+@media(max-width:426px){
+
+            
+body{
+    background-color: lightslategray;
+    font-size: 10px;
+}
+
+.container{
+    width: 80%;
+    margin: 50px auto;
+}
+
+.container > .contact-box {
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+}
+
+.container > .contact-box > .contact-left {
+    flex-basis: 90%;
+    padding: 50px 60px;
+    font-size: 15px;
+}
+
+.container > .contact-box > .contact-right {
+    flex-basis: 30%;
+    padding: 0px;
+    background: blueviolet;
+    color: white;
+     font-size: 20px;
+
+     margin-bottom: 20px;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: 700;
+}
+
+.container p {
+    margin-bottom: 40px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(166, 203, 20);
+}
+ 
+.input-row{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+
+}
+
+.input-row > ..input-group {
+    flex-basis: 45%;
+}
+
+.input{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid rgb(110, 5, 40);
+    outline: none;
+    padding-bottom: 5px;
+}
+
+textarea {
+    width: 100%;
+    border: 1px solid blue;
+    outline: none;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+label {
+    margin-top: 6px;
+    display: block;
+    color: black;
+}
+
+button {
+    width: 100px;
+    height: 30px;
+    background-color: rgb(0, 255, 64);
+    color: rgb(250, 91, 5);
+    border-radius: 999px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     box-shadow: 0 5px 10px 5px gray;
+
+     display: flex;
+     justify-content: center;
+     align-items: center;
+
+    
+}
+
+.contact-left h3 {
+    color: black;
+    font-weight: 500;
+    margin-top: 30px;
+}
+
+.contact-right h3 {
+    color: rgb(199, 12, 68);
+    font-weight: 500;
+    margin-top: 30px;
+}
+
+tr td:first-child {
+    padding-right: 15px;
+    font-size: 15px;
+}
+
+tr td {
+    padding-top: 15px;
+    font-size: 15px;
+}
+
+}
+
+}
+
+
+
